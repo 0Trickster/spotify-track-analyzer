@@ -410,7 +410,7 @@ outputs/
 ## Estructura del repositorio
 
 ```text
-Project-MLY-1/
+spotify-track-analyzer/
 │
 ├── app.py
 ├── requirements.txt
@@ -481,8 +481,8 @@ Project-MLY-1/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd Project-MLY-1
+git clone https://github.com/0Trickster/spotify-track-analyzer.git
+cd spotify-track-analyzer
 ```
 
 ### 2. Crear un entorno virtual (recomendado)
